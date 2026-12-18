@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReaderChatMultiStream: text-to-speech chat reader for live streams</title>
+<meta name="description" content="Free desktop app that reads the chat of your TikTok, Twitch and Kick live streams aloud in Spanish, all at once, with a profanity filter, alerts and overlays for OBS and TikTok LIVE Studio.">
+<meta property="og:title" content="ReaderChatMultiStream">
+<meta property="og:description" content="Reads the chat of your TikTok, Twitch and Kick live streams aloud in Spanish, all at once. Free.">
+<meta name="theme-color" content="#0f0f23">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Skip to content</a>
+<header>
+  <a class="marca" href="#contenido">ReaderChatMultiStream</a>
+  <a class="sec" href="#funciones">Features</a>
+  <a class="sec" href="#capturas">Screenshots</a>
+  <a class="sec" href="#overlays">Overlays</a>
+  <a class="sec" href="#movil">Android</a>
+  <a class="sec" href="#empezar">Get started</a>
+  <a class="sec" href="#preguntas">Questions</a>
+  <a href="#apoyar">Support</a>
+  <a class="idioma" href="../index.html" hreflang="es" lang="es" aria-label="Español">ES</a>
+</header>
+
+<main id="contenido">
+<section class="band hero">
+  <div>
+    <h1>Your chat, read aloud while you stream</h1>
+    <p class="lead">Connect your TikTok, Twitch and Kick live streams at the same time, using just each channel's name. The app reads messages one by one so you don't have to look at the screen.</p>
+    <div class="botones">
+      <a class="btn claro" data-enlace="descarga">Download free for Windows</a>
+      <a class="btn hueco" href="#apoyar">Support the project</a>
+    </div>
+    <small>Windows 10 and 11. No account and no signing in to any platform. Interface in English or Spanish. It reads in Spanish, or in English if you turn on translation. By downloading it you accept the <a href="terms.html">Terms of use</a>.</small>
+    <small class="solo-movil">This download is for computers. <button type="button" id="copiar">Copy the link to open it there</button></small>
+  </div>
+
+  <div class="demo" id="demo">
+    <div class="ahora">
+      <div class="ondas" aria-hidden="true">
+        <i style="--h:22px;--d:0s"></i><i style="--h:44px;--d:.15s"></i><i style="--h:56px;--d:.3s"></i><i style="--h:34px;--d:.1s"></i><i style="--h:18px;--d:.25s"></i>
+      </div>
+      <div aria-live="polite"><span id="estado">Next to be read</span><p id="frase" lang="es">lucía envió 10 Rosa</p></div>
+    </div>
+    <ul class="cola" id="cola" lang="es" aria-label="Reading queue">
+      <li>ana dice: hola a todos <em>TikTok</em></li>
+      <li>leo dice: qué buena partida <em>Twitch</em></li>
+      <li>marta dice: saludos desde Lima <em>Kick</em></li>
+    </ul>
+    <div class="mandos">
+      <button type="button" id="oir">Listen to the demo</button>
+      <button type="button" id="mas-chat">Add message</button>
+      <button type="button" id="mas-regalo">Add gift</button>
+    </div>
+    <small>Sample messages in Spanish, the language the app speaks by default. Gifts go ahead of chat, just like in the app. It uses your browser's voice; the app uses others.</small>
+  </div>
+</section>
+
+<section class="band" id="funciones">
+  <h2>You play or talk, the app takes care of the chat</h2>
+  <dl class="filas">
+    <div><dt>Voice reading</dt><dd>
+      <p>Reads comments, gifts, subscriptions and new followers in a single queue. You can pause, skip or clear the queue whenever you want.</p>
+      <p>Choose between your system voice, which works offline, and online neural voices, including 12 character voices. You set the speed, the volume and the output device.</p></dd></div>
+    <div><dt>Profanity filter</dt><dd>
+      <p>Comes with a list of more than 360 insults in several languages and detects them even when disguised with numbers, dots or repeated letters.</p>
+      <p>Decide whether to skip the whole message or just the word. You can also mute people who use insults and add your own words and exceptions.</p></dd></div>
+    <div><dt>You choose who gets read</dt><dd>
+      <p>Everyone, or only followers, fan club members, or super fans and subscribers. Your messages and your moderators' messages are always read.</p></dd></div>
+    <div><dt>Message translation</dt><dd>
+      <p>If you turn it on, it translates the chat before reading it: from English to Spanish or from Spanish to English. It happens on your computer, without sending the chat to anyone. Slang may be translated badly.</p></dd></div>
+    <div><dt>Multistream</dt><dd>
+      <p>Each platform connects and disconnects separately: if one drops, the others keep going. You can send each one's voice to a different device so each live stream hears only its own chat.</p></dd></div>
+    <div><dt>Chat designer</dt><dd>
+      <p>A separate window to style the on-screen chat and see the result right away. There are five ready-made styles and you can write your own CSS.</p></dd></div>
+  </dl>
+</section>
+
+<section class="band capturas" id="capturas">
+  <h2>See the app</h2>
+  <p class="lead">Real screenshots of the desktop version, connected to TikTok, Twitch and Kick at the same time.</p>
+  <div class="galeria">
+    <figure class="principal"><a href="../capturas/directo-en.webp"><img src="../capturas/directo-en.webp" width="1264" height="781" decoding="async" alt="Live view with TikTok, Twitch and Kick connected and the list of messages, gifts, a raid and a new follower"></a><figcaption>Live: the three platforms connected, the reading queue and filters by event type and platform.</figcaption></figure>
+    <figure><a href="../capturas/temporizador-en.webp"><img src="../capturas/temporizador-en.webp" width="1264" height="781" loading="lazy" decoding="async" alt="Timer tab with the time running and the extensible time rules"></a><figcaption>Timer with extensible time: each rule decides whether it adds or removes time.</figcaption></figure>
+    <figure><a href="../capturas/alertas-en.webp"><img src="../capturas/alertas-en.webp" width="1264" height="781" loading="lazy" decoding="async" alt="Alerts tab with the likes alert settings"></a><figcaption>Alerts with your own message, image or GIF and sound.</figcaption></figure>
+    <figure><a href="../capturas/chat-en.webp"><img src="../capturas/chat-en.webp" width="1264" height="781" loading="lazy" decoding="async" alt="Chat tab with the on-screen chat options"></a><figcaption>On-screen chat, with a style designer.</figcaption></figure>
+    <figure><a href="../capturas/plataformas-en.webp"><img src="../capturas/plataformas-en.webp" width="1264" height="781" loading="lazy" decoding="async" alt="Platforms tab with the table of features per platform"></a><figcaption>What works on each platform, inside the app itself.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band overlays" id="overlays">
+  <h2>Overlays for OBS and TikTok LIVE Studio</h2>
+  <p class="lead">Copy the address of each one and paste it into your streaming software. They have a transparent background, and most include a test mode.</p>
+  <div class="muestras">
+    <div class="ancha"><div class="escena">
+      <div class="burbuja"><b>ana</b> hello everyone</div><div class="burbuja"><b>leo</b> what a great match</div><div class="burbuja"><b>marta</b> greetings from Lima</div></div>
+      <h3>On-screen chat</h3><p>Messages from all three platforms, mixed in order of arrival.</p></div>
+    <div class="ancha"><div class="escena centro">
+      <svg class="regalito" viewBox="0 0 74 74" aria-hidden="true"><path d="M37 22C22 22 14 4 26 4c8 0 11 11 11 18C37 15 40 4 48 4c12 0 4 18-11 18" fill="none" stroke="#fff" stroke-width="5"/><path d="M4 22h66v14H4z" fill="#fe6180"/><path d="M9 36h56v34H9z" fill="#fe2c55"/><path d="M42 36h23v34H42z" fill="#be2140"/><path d="M31 22h12v48H31z" fill="#fff"/></svg>
+      <div>lucía sent 10 Rose!</div></div>
+      <h3>Alerts</h3><p>Your own image or GIF, sound and message for likes, followers, fans, donations and Twitch raids.</p></div>
+    <div><div class="escena"><div>Follower goal</div><div class="barra"><i></i></div><div>1.230 / 1.500</div></div>
+      <h3>Follower goal</h3><p>Live progress and a celebration when you reach it. TikTok only.</p></div>
+    <div><div class="escena"><div class="puesto">1 ana <span>940</span></div><div class="puesto">2 leo <span>715</span></div><div class="puesto">3 marta <span>480</span></div></div>
+      <h3>Rankings</h3><p>The 5 viewers with the most likes and the 5 who gift the most. TikTok only.</p></div>
+    <div><div class="escena"><div class="cifra">7</div><div class="centro">Wins</div></div>
+      <h3>Counter, timer and viewers</h3><p>Control the counter with keyboard shortcuts, without leaving your game. The timer can be extensible: donations, subs or raids add or remove time, following your rules.</p></div>
+  </div>
+  <h3 class="subtitulo">What works on each platform</h3>
+  <div class="tabla"><table>
+    <thead><tr><th scope="col">Overlay</th><th scope="col">TikTok</th><th scope="col">Twitch</th><th scope="col">Kick</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">On-screen chat</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Alerts · Likes</th><td>Every X likes</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Alerts · New follower</th><td>Yes</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Alerts · New fan</th><td>Fan club and Super Fan</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Alerts · Donation</th><td>Gifts</td><td>Bits and gifted subs</td><td>Kicks and gifted subs</td></tr>
+      <tr><th scope="row">Alerts · Raid</th><td class="no">—</td><td>Yes, with the viewers</td><td class="no">—</td></tr>
+      <tr><th scope="row">Top likes</th><td>Likes</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Top donors</th><td>Gifts</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Counter</th><td>By hand or with shortcuts</td><td>By hand or with shortcuts</td><td>By hand or with shortcuts</td></tr>
+      <tr><th scope="row">Follower goal</th><td>Followers</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Timer</th><td>By hand</td><td>By hand</td><td>By hand</td></tr>
+      <tr><th scope="row">Extensible time</th><td>Coins, gifts, followers and likes</td><td>Bits, subs, gifted subs and raids</td><td>Kicks, subs and gifted subs</td></tr>
+      <tr><th scope="row">Viewers</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    </tbody></table></div>
+  <p class="nota">TikTok sends more data than Twitch and Kick. What a platform doesn't send doesn't appear in its overlay. In the app you'll find it under <b>Overlays › Platforms</b>, and each tab shows which platforms it works with.</p>
+</section>
+
+<section class="band">
+  <h2>What is read on each platform</h2>
+  <div class="tabla"><table>
+    <thead><tr><th scope="col">Event</th><th scope="col">TikTok</th><th scope="col">Twitch</th><th scope="col">Kick</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Chat</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Donations</th><td>Gifts</td><td>Bits and gifted subs</td><td>Kicks and gifted subs</td></tr>
+      <tr><th scope="row">Subscrip&shy;tions</th><td class="no">No</td><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">New followers</th><td>Yes</td><td class="no">No</td><td class="no">No</td></tr>
+      <tr><th scope="row">Raids</th><td class="no">No</td><td>Yes</td><td class="no">No</td></tr>
+    </tbody></table></div>
+  <p class="nota">Twitch and Kick don't report new followers without signing in, and the app never asks for your account.</p>
+</section>
+
+<section class="band movil" id="movil">
+  <h2>ReaderChatMultiStream, on your computer and on Android</h2>
+  <p class="lead">It's the same app in two versions. Both read the chat from TikTok, Twitch and Kick at the same time, with the same reading queue, profanity filter and counter. The Android version is simpler and works without a computer. It's in testing and not yet public on Google Play.</p>
+  <div class="versiones">
+    <div>
+      <h3>Only in the Android version</h3>
+      <ul>
+        <li><b>Floating bubble:</b> the chat and controls on top of any other app.</li>
+        <li><b>Screen off:</b> it keeps reading, with controls in the notification.</li>
+        <li><b>Gift sound per platform:</b> a different one for TikTok, Twitch and Kick.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Only in the desktop version</h3>
+      <ul>
+        <li><b>Overlays</b> for OBS and TikTok LIVE Studio: chat, alerts, goal, rankings, counter, timer and viewers.</li>
+        <li><b>Chat designer</b> with preview and custom CSS.</li>
+        <li><b>Neural and character voices.</b> The phone uses Android's voices.</li>
+        <li><b>Audio output</b> of your choice, even one per platform.</li>
+        <li><b>Global keyboard shortcuts</b> for the counter.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="botones"><a class="btn rojo" data-enlace="movil">View on Google Play</a></div>
+  <p class="nota">For Android 8.0 or later. There is no iPhone version.</p>
+</section>
+
+<section class="band tinte" id="empezar">
+  <h2>Ready in four steps</h2>
+  <ol class="pasos">
+    <li><h3>Download and open the app</h3><p>There's nothing else to install. The first time, Windows may ask you to confirm.</p></li>
+    <li><h3>Connect your channels</h3><p>Enter your TikTok, Twitch or Kick username and click Connect. The live stream must have started.</p></li>
+    <li><h3>Choose the voice</h3><p>Try the voices in Settings and pick where they play. To let your audience hear it, you can use a virtual audio cable such as VB-CABLE.</p></li>
+    <li><h3>Add the overlays</h3><p>In OBS, a Browser source. In TikTok LIVE Studio, Add source › Link, with the public link the app creates.</p></li>
+  </ol>
+</section>
+
+<section class="band apoyar" id="apoyar">
+  <div>
+    <h2>The app is free and complete. If it helps you, you can help it keep going</h2>
+    <p class="lead">Donations are voluntary and don't unlock anything: everyone has the same features.</p>
+    <div class="botones"><a class="btn claro" data-enlace="donar">Make a donation</a></div>
+  </div>
+  <ul>
+    <li>Fixing the connection when TikTok, Twitch or Kick change something.</li>
+    <li>Spending time on improvements and new features.</li>
+    <li>Paying the costs of publishing the app, such as signing the installer.</li>
+  </ul>
+</section>
+
+<section class="band" id="preguntas">
+  <h2>Frequently asked questions</h2>
+  <div class="preguntas">
+    <details open><summary>Is the app in English?</summary><p>The interface is. The app opens in Spanish: go to <span lang="es">Ajustes › Apariencia › Idioma de la interfaz</span>, choose English and reopen the app. It reads the chat in Spanish by default (“<span lang="es">ana dice: …</span>”). To hear it in English, go to Settings › Reading and choose to translate from Spanish to English: it will then use an English voice.</p></details>
+    <details><summary>Windows shows a warning when I open it. What do I do?</summary><p>Windows may warn about programs that are new or not digitally signed. If you downloaded it from this page, click “More info” and then “Run anyway”.</p></details>
+    <details><summary>Do I have to give my TikTok, Twitch or Kick password?</summary><p>No. You only enter the channel name. If someone asks you for a password on behalf of this app, it isn't the app.</p></details>
+    <details><summary>TikTok LIVE Studio rejects the overlay address</summary><p>It doesn't accept addresses from your own computer. In Overlays › Links, click “Create public link”, then use “Copy for LIVE Studio” on each overlay. The link changes every time it's created, so update it for each live stream. OBS doesn't need it.</p></details>
+    <details><summary>The voice can't be understood</summary><p>This happens when an English voice reads Spanish phrases. Choose a neural voice in Settings › Voice, or install a Spanish voice in Windows: Settings › Time &amp; language › Speech › Add voices.</p></details>
+    <details><summary>Is there a phone version?</summary><p>Yes. ReaderChatMultiStream also has an Android version, with fewer features than the desktop one: it reads and moderates the chat, but has no overlays, chat designer or character voices. In return, it adds a floating bubble and reading with the screen off. It's in testing and not yet public on Google Play. <a href="#movil">See all the differences</a></p></details>
+    <details><summary>Does it work on Mac?</summary><p>The program is compatible with macOS 12 or later, but for now only the Windows download is offered here.</p></details>
+    <details><summary>Can a platform stop working?</summary><p>Yes, temporarily. The connection to TikTok and Kick doesn't use an official channel, so a change on their side may require a new version. The other platforms keep working in the meantime.</p></details>
+    <details><summary>How do I report a bug or suggest an improvement?</summary><p>Say what happened, what you were doing and which version you use. <a data-enlace="contacto">Write to the developer</a></p></details>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <nav><a href="#funciones">Features</a><a href="#movil">Android</a><a href="#empezar">Get started</a><a href="#apoyar">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of use</a><a href="licenses.html">Third-party licenses</a><a data-enlace="contacto">Contact</a><a href="../index.html" hreflang="es" lang="es">Español</a></nav>
+  <p>ReaderChatMultiStream is an independent project. It is not affiliated with or endorsed by TikTok, Twitch, Kick or OBS. Their names belong to their respective owners.</p>
+</footer>
+
+<dialog id="gracias">
+  <h2>Thanks for downloading!</h2>
+  <p>Your download has started. If the app is useful in your live streams, you can support its development.</p>
+  <div class="botones"><a class="btn claro" data-enlace="donar">Make a donation</a><button type="button" class="btn hueco" id="cerrar">Not now</button></div>
+</dialog>
+<script src="../config.js"></script>
+<script src="../web.js"></script>
+</body>
+</html>

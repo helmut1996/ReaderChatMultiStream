@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReaderChatMultiStream: lector de chat por voz para directos</title>
+<meta name="description" content="App gratuita de escritorio que lee en voz alta el chat de tus directos de TikTok, Twitch y Kick a la vez, con filtro de groserías, alertas y overlays para OBS y TikTok LIVE Studio.">
+<meta property="og:title" content="ReaderChatMultiStream">
+<meta property="og:description" content="Lee en voz alta el chat de tus directos de TikTok, Twitch y Kick a la vez. Gratis.">
+<meta name="theme-color" content="#0f0f23">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header>
+  <a class="marca" href="#contenido">ReaderChatMultiStream</a>
+  <a class="sec" href="#funciones">Funciones</a>
+  <a class="sec" href="#capturas">Capturas</a>
+  <a class="sec" href="#overlays">Overlays</a>
+  <a class="sec" href="#movil">Android</a>
+  <a class="sec" href="#empezar">Cómo empezar</a>
+  <a class="sec" href="#preguntas">Preguntas</a>
+  <a href="#apoyar">Apoyar</a>
+  <a class="idioma" href="en/index.html" hreflang="en" lang="en" aria-label="English">EN</a>
+</header>
+
+<main id="contenido">
+<section class="band hero">
+  <div>
+    <h1>Tu chat, leído en voz alta mientras transmites</h1>
+    <p class="lead">Conecta tus directos de TikTok, Twitch y Kick a la vez, solo con el nombre de cada canal. La app lee los mensajes uno a uno para que no tengas que mirar la pantalla.</p>
+    <div class="botones">
+      <a class="btn claro" data-enlace="descarga">Descargar gratis para Windows</a>
+      <a class="btn hueco" href="#apoyar">Apoyar el proyecto</a>
+    </div>
+    <small>Windows 10 y 11. Sin cuenta y sin iniciar sesión en ninguna plataforma. Interfaz en español o inglés. Al descargarla aceptas los <a href="terminos.html">Términos de uso</a>.</small>
+    <small class="solo-movil">Esta descarga es para computadora. <button type="button" id="copiar">Copiar el enlace para abrirlo allí</button></small>
+  </div>
+
+  <div class="demo" id="demo">
+    <div class="ahora">
+      <div class="ondas" aria-hidden="true">
+        <i style="--h:22px;--d:0s"></i><i style="--h:44px;--d:.15s"></i><i style="--h:56px;--d:.3s"></i><i style="--h:34px;--d:.1s"></i><i style="--h:18px;--d:.25s"></i>
+      </div>
+      <div aria-live="polite"><span id="estado">Siguiente en leerse</span><p id="frase">lucía envió 10 Rosa</p></div>
+    </div>
+    <ul class="cola" id="cola" aria-label="Cola de lectura">
+      <li>ana dice: hola a todos <em>TikTok</em></li>
+      <li>leo dice: qué buena partida <em>Twitch</em></li>
+      <li>marta dice: saludos desde Lima <em>Kick</em></li>
+    </ul>
+    <div class="mandos">
+      <button type="button" id="oir">Escuchar la demo</button>
+      <button type="button" id="mas-chat">Añadir mensaje</button>
+      <button type="button" id="mas-regalo">Añadir regalo</button>
+    </div>
+    <small>Mensajes de ejemplo. Los regalos pasan delante del chat, igual que en la app. Suena con la voz de tu navegador; la app usa otras.</small>
+  </div>
+</section>
+
+<section class="band" id="funciones">
+  <h2>Tú juegas o conversas, la app se ocupa del chat</h2>
+  <dl class="filas">
+    <div><dt>Lectura por voz</dt><dd>
+      <p>Lee comentarios, regalos, suscripciones y nuevos seguidores en una sola cola. Puedes pausar, saltar o vaciar la cola cuando quieras.</p>
+      <p>Elige entre la voz de tu sistema, que funciona sin Internet, y voces neuronales en línea, incluidas 12 voces de personaje. Ajustas la velocidad, el volumen y el dispositivo de salida.</p></dd></div>
+    <div><dt>Filtro de groserías</dt><dd>
+      <p>Trae una lista de más de 360 insultos en varios idiomas y los detecta aunque vengan disfrazados con números, puntos o letras repetidas.</p>
+      <p>Decide si se omite el mensaje entero o solo la palabra. También puedes silenciar a quien insulta y añadir tus propias palabras y excepciones.</p></dd></div>
+    <div><dt>Tú eliges a quién se lee</dt><dd>
+      <p>A todos, o solo a seguidores, club de fans o superfans y suscriptores. Tus mensajes y los de tus moderadores se leen siempre.</p></dd></div>
+    <div><dt>Traducción de mensajes</dt><dd>
+      <p>Si la activas, traduce el chat antes de leerlo: del inglés al español o del español al inglés. Se hace en tu equipo, sin enviar el chat a nadie. La jerga puede traducirse mal.</p></dd></div>
+    <div><dt>Multistream</dt><dd>
+      <p>Cada plataforma se conecta y desconecta por separado: si una se cae, las demás siguen. Puedes enviar la voz de cada una a un dispositivo distinto para que cada directo oiga solo su chat.</p></dd></div>
+    <div><dt>Diseñador de chat</dt><dd>
+      <p>Una ventana aparte para dar estilo al chat que sale en pantalla y ver el resultado al momento. Hay cinco estilos listos y puedes escribir tu propio CSS.</p></dd></div>
+  </dl>
+</section>
+
+<section class="band capturas" id="capturas">
+  <h2>Así se ve la app</h2>
+  <p class="lead">Capturas reales de la versión de escritorio, conectada a TikTok, Twitch y Kick a la vez.</p>
+  <div class="galeria">
+    <figure class="principal"><a href="capturas/directo-es.webp"><img src="capturas/directo-es.webp" width="1264" height="781" decoding="async" alt="Vista Directo con TikTok, Twitch y Kick conectados y la lista de mensajes, regalos, una raid y un nuevo seguidor"></a><figcaption>Directo: conexión de las tres plataformas, cola de lectura y filtros por tipo de evento y plataforma.</figcaption></figure>
+    <figure><a href="capturas/temporizador-es.webp"><img src="capturas/temporizador-es.webp" width="1264" height="781" loading="lazy" decoding="async" alt="Pestaña Temporizador con el tiempo en marcha y las reglas de tiempo extensible"></a><figcaption>Temporizador con tiempo extensible: cada regla decide si suma o resta tiempo.</figcaption></figure>
+    <figure><a href="capturas/alertas-es.webp"><img src="capturas/alertas-es.webp" width="1264" height="781" loading="lazy" decoding="async" alt="Pestaña Alertas con la configuración de la alerta de likes"></a><figcaption>Alertas con mensaje, imagen o GIF y sonido propios.</figcaption></figure>
+    <figure><a href="capturas/chat-es.webp"><img src="capturas/chat-es.webp" width="1264" height="781" loading="lazy" decoding="async" alt="Pestaña Chat con las opciones del chat en pantalla"></a><figcaption>Chat en pantalla, con diseñador de estilos.</figcaption></figure>
+    <figure><a href="capturas/plataformas-es.webp"><img src="capturas/plataformas-es.webp" width="1264" height="781" loading="lazy" decoding="async" alt="Pestaña Plataformas con la tabla de funciones por plataforma"></a><figcaption>Qué funciona en cada plataforma, dentro de la propia app.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band overlays" id="overlays">
+  <h2>Overlays para OBS y TikTok LIVE Studio</h2>
+  <p class="lead">Copia la dirección de cada uno y pégala en tu programa de directo. Tienen fondo transparente, y la mayoría incluye un modo de prueba.</p>
+  <div class="muestras">
+    <div class="ancha"><div class="escena">
+      <div class="burbuja"><b>ana</b> hola a todos</div><div class="burbuja"><b>leo</b> qué buena partida</div><div class="burbuja"><b>marta</b> saludos desde Lima</div></div>
+      <h3>Chat en pantalla</h3><p>Los mensajes de las tres plataformas mezclados en orden de llegada.</p></div>
+    <div class="ancha"><div class="escena centro">
+      <svg class="regalito" viewBox="0 0 74 74" aria-hidden="true"><path d="M37 22C22 22 14 4 26 4c8 0 11 11 11 18C37 15 40 4 48 4c12 0 4 18-11 18" fill="none" stroke="#fff" stroke-width="5"/><path d="M4 22h66v14H4z" fill="#fe6180"/><path d="M9 36h56v34H9z" fill="#fe2c55"/><path d="M42 36h23v34H42z" fill="#be2140"/><path d="M31 22h12v48H31z" fill="#fff"/></svg>
+      <div>¡lucía envió 10 Rosa!</div></div>
+      <h3>Alertas</h3><p>Imagen o GIF, sonido y mensaje propios para likes, seguidores, fans, donaciones y raids de Twitch.</p></div>
+    <div><div class="escena"><div>Meta de seguidores</div><div class="barra"><i></i></div><div>1.230 / 1.500</div></div>
+      <h3>Meta de seguidores</h3><p>Progreso en vivo y celebración al llegar. Solo TikTok.</p></div>
+    <div><div class="escena"><div class="puesto">1 ana <span>940</span></div><div class="puesto">2 leo <span>715</span></div><div class="puesto">3 marta <span>480</span></div></div>
+      <h3>Rankings</h3><p>Los 5 espectadores con más likes y los 5 que más regalan. Solo TikTok.</p></div>
+    <div><div class="escena"><div class="cifra">7</div><div class="centro">Victorias</div></div>
+      <h3>Contador, temporizador y espectadores</h3><p>El contador se maneja con atajos de teclado, sin salir del juego. El temporizador puede ser extensible: las donaciones, subs o raids suman o restan tiempo, según tus reglas.</p></div>
+  </div>
+  <h3 class="subtitulo">Qué funciona en cada plataforma</h3>
+  <div class="tabla"><table>
+    <thead><tr><th scope="col">Overlay</th><th scope="col">TikTok</th><th scope="col">Twitch</th><th scope="col">Kick</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Chat en pantalla</th><td>Sí</td><td>Sí</td><td>Sí</td></tr>
+      <tr><th scope="row">Alertas · Likes</th><td>Cada X likes</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Alertas · Nuevo seguidor</th><td>Sí</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Alertas · Nuevo fan</th><td>Club de fans y Super Fan</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Alertas · Donación</th><td>Regalos</td><td>Bits y subs regaladas</td><td>Kicks y subs regaladas</td></tr>
+      <tr><th scope="row">Alertas · Raid</th><td class="no">—</td><td>Sí, con los espectadores</td><td class="no">—</td></tr>
+      <tr><th scope="row">Top tap-tap</th><td>Likes</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Top donadores</th><td>Regalos</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Contador</th><td>A mano o con atajos</td><td>A mano o con atajos</td><td>A mano o con atajos</td></tr>
+      <tr><th scope="row">Meta de seguidores</th><td>Seguidores</td><td class="no">—</td><td class="no">—</td></tr>
+      <tr><th scope="row">Temporizador</th><td>A mano</td><td>A mano</td><td>A mano</td></tr>
+      <tr><th scope="row">Tiempo extensible</th><td>Monedas, regalos, seguidores y likes</td><td>Bits, subs, subs regaladas y raids</td><td>Kicks, subs y subs regaladas</td></tr>
+      <tr><th scope="row">Espectadores</th><td>Sí</td><td>Sí</td><td>Sí</td></tr>
+    </tbody></table></div>
+  <p class="nota">TikTok envía más datos que Twitch y Kick. Lo que una plataforma no envía no aparece en su overlay. En la app lo ves en <b>Overlays › Plataformas</b>, y cada pestaña indica con qué plataformas funciona.</p>
+</section>
+
+<section class="band">
+  <h2>Qué se lee en cada plataforma</h2>
+  <div class="tabla"><table>
+    <thead><tr><th scope="col">Evento</th><th scope="col">TikTok</th><th scope="col">Twitch</th><th scope="col">Kick</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Chat</th><td>Sí</td><td>Sí</td><td>Sí</td></tr>
+      <tr><th scope="row">Donaciones</th><td>Regalos</td><td>Bits y subs regaladas</td><td>Kicks y subs regaladas</td></tr>
+      <tr><th scope="row">Suscrip&shy;ciones</th><td class="no">No</td><td>Sí</td><td>Sí</td></tr>
+      <tr><th scope="row">Nuevos seguidores</th><td>Sí</td><td class="no">No</td><td class="no">No</td></tr>
+      <tr><th scope="row">Raids</th><td class="no">No</td><td>Sí</td><td class="no">No</td></tr>
+    </tbody></table></div>
+  <p class="nota">Twitch y Kick no informan de los nuevos seguidores sin iniciar sesión, y la app nunca te pide tu cuenta.</p>
+</section>
+
+<section class="band movil" id="movil">
+  <h2>ReaderChatMultiStream, en computadora y en Android</h2>
+  <p class="lead">Es la misma app en dos versiones. Las dos leen el chat de TikTok, Twitch y Kick a la vez, con la misma cola de lectura, filtro de groserías y contador. La de Android es más sencilla y funciona sin computadora. Está en fase de prueba y todavía no es pública en Google Play.</p>
+  <div class="versiones">
+    <div>
+      <h3>Solo en la versión para Android</h3>
+      <ul>
+        <li><b>Burbuja flotante:</b> el chat y los controles encima de cualquier otra app.</li>
+        <li><b>Pantalla apagada:</b> sigue leyendo, con controles en la notificación.</li>
+        <li><b>Sonido de regalo por plataforma:</b> uno distinto para TikTok, Twitch y Kick.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Solo en la versión de escritorio</h3>
+      <ul>
+        <li><b>Overlays</b> para OBS y TikTok LIVE Studio: chat, alertas, meta, rankings, contador, temporizador y espectadores.</li>
+        <li><b>Diseñador de chat</b> con vista previa y CSS propio.</li>
+        <li><b>Voces neuronales y de personaje.</b> El teléfono usa las voces de Android.</li>
+        <li><b>Salida de audio</b> a elegir, también una por plataforma.</li>
+        <li><b>Atajos de teclado</b> globales para el contador.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="botones"><a class="btn rojo" data-enlace="movil">Ver en Google Play</a></div>
+  <p class="nota">Para Android 8.0 o posterior. No hay versión para iPhone.</p>
+</section>
+
+<section class="band tinte" id="empezar">
+  <h2>Listo en cuatro pasos</h2>
+  <ol class="pasos">
+    <li><h3>Descarga y abre la app</h3><p>No hay que instalar nada más. La primera vez, Windows puede pedirte confirmación.</p></li>
+    <li><h3>Conecta tus canales</h3><p>Escribe tu usuario de TikTok, Twitch o Kick y pulsa Conectar. El directo tiene que estar iniciado.</p></li>
+    <li><h3>Elige la voz</h3><p>Prueba las voces en Ajustes y escoge por dónde suena. Para que la oiga tu audiencia puedes usar un cable de audio virtual, como VB-CABLE.</p></li>
+    <li><h3>Añade los overlays</h3><p>En OBS, una fuente Navegador. En TikTok LIVE Studio, Añadir fuente › Enlace, con el enlace público que crea la app.</p></li>
+  </ol>
+</section>
+
+<section class="band apoyar" id="apoyar">
+  <div>
+    <h2>La app es gratis y completa. Si te ayuda, puedes ayudarla a seguir</h2>
+    <p class="lead">Las donaciones son voluntarias y no desbloquean nada: todo el mundo tiene las mismas funciones.</p>
+    <div class="botones"><a class="btn claro" data-enlace="donar">Hacer una donación</a></div>
+  </div>
+  <ul>
+    <li>Arreglar la conexión cuando TikTok, Twitch o Kick cambian algo.</li>
+    <li>Dedicar tiempo a mejoras y funciones nuevas.</li>
+    <li>Pagar los gastos de publicar la app, como la firma del instalador.</li>
+  </ul>
+</section>
+
+<section class="band" id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <div class="preguntas">
+    <details open><summary>Windows muestra un aviso al abrirla. ¿Qué hago?</summary><p>Windows puede avisar con los programas nuevos o sin firma digital. Si la descargaste desde esta página, pulsa «Más información» y luego «Ejecutar de todas formas».</p></details>
+    <details><summary>¿Tengo que dar mi contraseña de TikTok, Twitch o Kick?</summary><p>No. Solo escribes el nombre del canal. Si alguien te pide una contraseña en nombre de esta app, no es la app.</p></details>
+    <details><summary>TikTok LIVE Studio rechaza la dirección del overlay</summary><p>No acepta direcciones de tu propio equipo. En la vista Directo, pulsa «Crear enlace público» y usa «Copiar para LIVE Studio». El enlace cambia cada vez que se crea, así que actualízalo en cada directo. En OBS no hace falta.</p></details>
+    <details><summary>La voz suena en inglés o no se entiende</summary><p>Elige una voz neuronal en Ajustes › Voz, o instala una voz en español en Windows: Configuración › Hora e idioma › Voz › Agregar voces.</p></details>
+    <details><summary>¿Hay versión para celular?</summary><p>Sí. ReaderChatMultiStream también tiene versión para Android, con menos funciones que la de escritorio: lee el chat y lo modera, pero no tiene overlays, diseñador de chat ni voces de personaje. A cambio, añade burbuja flotante y lectura con la pantalla apagada. Está en fase de prueba y aún no es pública en Google Play. <a href="#movil">Ver todas las diferencias</a></p></details>
+    <details><summary>¿Funciona en Mac?</summary><p>El programa es compatible con macOS 12 o posterior, pero por ahora aquí solo se ofrece la descarga para Windows.</p></details>
+    <details><summary>¿Puede dejar de funcionar una plataforma?</summary><p>Sí, de forma temporal. La conexión con TikTok y Kick no usa una vía oficial, así que un cambio suyo puede obligar a publicar una versión nueva. Las demás plataformas siguen funcionando mientras tanto.</p></details>
+    <details><summary>¿Cómo aviso de un error o propongo una mejora?</summary><p>Cuenta qué pasó, qué estabas haciendo y qué versión usas. <a data-enlace="contacto">Escribir al desarrollador</a></p></details>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <nav><a href="#funciones">Funciones</a><a href="#movil">Android</a><a href="#empezar">Cómo empezar</a><a href="#apoyar">Apoyar</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos de uso</a><a href="licencias.html">Licencias de terceros</a><a data-enlace="contacto">Contacto</a><a href="en/index.html" hreflang="en" lang="en">English</a></nav>
+  <p>ReaderChatMultiStream es un proyecto independiente. No está afiliado a TikTok, Twitch, Kick ni OBS, ni cuenta con su respaldo. Sus nombres pertenecen a sus respectivos dueños.</p>
+</footer>
+
+<dialog id="gracias">
+  <h2>¡Gracias por descargarla!</h2>
+  <p>La descarga ya ha empezado. Si la app te resulta útil en tus directos, puedes apoyar su desarrollo.</p>
+  <div class="botones"><a class="btn claro" data-enlace="donar">Hacer una donación</a><button type="button" class="btn hueco" id="cerrar">Ahora no</button></div>
+</dialog>
+<script src="config.js"></script>
+<script src="web.js"></script>
+</body>
+</html>
