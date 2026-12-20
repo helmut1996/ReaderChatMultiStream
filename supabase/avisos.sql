@@ -27,8 +27,8 @@ begin
     headers := jsonb_build_object(
       'Content-Type', 'application/json',
       'Accept',       'application/json',
-      'Origin',       'https://helmut1996.github.io',
-      'Referer',      'https://helmut1996.github.io/ReaderChatMultiStream/',
+      'Origin',       'https://readerchatmultistream.live',
+      'Referer',      'https://readerchatmultistream.live/',
       'User-Agent',   'Mozilla/5.0 (compatible; ReaderChatMultiStream-avisos/1.0)'
     )
   );
