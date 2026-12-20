@@ -18,17 +18,18 @@
   <a class="sec" href="#funciones">Features</a>
   <a class="sec" href="#capturas">Screenshots</a>
   <a class="sec" href="#overlays">Overlays</a>
-  <a class="sec" href="#movil">Android</a>
-  <a class="sec" href="#empezar">Get started</a>
   <a class="sec" href="#preguntas">Questions</a>
+  <a class="sec" href="#opiniones">Reviews</a>
   <a href="#apoyar">Support</a>
+  <a class="btn claro mini" data-enlace="descarga">Download</a>
   <a class="idioma" href="../index.html" hreflang="es" lang="es" aria-label="Español">ES</a>
 </header>
 
 <main id="contenido">
 <section class="band hero">
   <div>
-    <h1>Your chat, read aloud while you stream</h1>
+    <ul class="sello" aria-label="Free, for TikTok, Twitch and Kick"><li class="gratis">Free</li><li class="tiktok">TikTok</li><li class="twitch">Twitch</li><li class="kick">Kick</li></ul>
+    <h1>Your chat, <span class="acento">read aloud</span> while you stream</h1>
     <p class="lead">Connect your TikTok, Twitch and Kick live streams at the same time, using just each channel's name. The app reads messages one by one so you don't have to look at the screen.</p>
     <div class="botones">
       <a class="btn claro" data-enlace="descarga">Download free for Windows</a>
@@ -62,19 +63,19 @@
 <section class="band" id="funciones">
   <h2>You play or talk, the app takes care of the chat</h2>
   <dl class="filas">
-    <div><dt>Voice reading</dt><dd>
+    <div><span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span><dt>Voice reading</dt><dd>
       <p>Reads comments, gifts, subscriptions and new followers in a single queue. You can pause, skip or clear the queue whenever you want.</p>
       <p>Choose between your system voice, which works offline, and online neural voices, including 12 character voices. You set the speed, the volume and the output device.</p></dd></div>
-    <div><dt>Profanity filter</dt><dd>
+    <div><span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><dt>Profanity filter</dt><dd>
       <p>Comes with a list of more than 360 insults in several languages and detects them even when disguised with numbers, dots or repeated letters.</p>
       <p>Decide whether to skip the whole message or just the word. You can also mute people who use insults and add your own words and exceptions.</p></dd></div>
-    <div><dt>You choose who gets read</dt><dd>
+    <div><span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></span><dt>You choose who gets read</dt><dd>
       <p>Everyone, or only followers, fan club members, or super fans and subscribers. Your messages and your moderators' messages are always read.</p></dd></div>
-    <div><dt>Message translation</dt><dd>
+    <div><span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h8M8 3v2c0 4-2 7-5 9M6 9c1 2 3 4 6 5M13 21l4-9 4 9M14.5 18h5"/></svg></span><dt>Message translation</dt><dd>
       <p>If you turn it on, it translates the chat before reading it: from English to Spanish or from Spanish to English. It happens on your computer, without sending the chat to anyone. Slang may be translated badly.</p></dd></div>
-    <div><dt>Multistream</dt><dd>
+    <div><span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 8a5.5 5.5 0 0 0 0 8M16 8a5.5 5.5 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg></span><dt>Multistream</dt><dd>
       <p>Each platform connects and disconnects separately: if one drops, the others keep going. You can send each one's voice to a different device so each live stream hears only its own chat.</p></dd></div>
-    <div><dt>Chat designer</dt><dd>
+    <div><span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.5-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></span><dt>Chat designer</dt><dd>
       <p>A separate window to style the on-screen chat and see the result right away. There are five ready-made styles and you can write your own CSS.</p></dd></div>
   </dl>
 </section>
@@ -181,6 +182,33 @@
   </ol>
 </section>
 
+<section class="band" id="opiniones">
+  <h2>What people who use it say</h2>
+  <p class="lead">Reviews from streamers who use the app. Every review is checked before it's published.</p>
+  <div class="opiniones">
+    <div>
+      <p class="media" id="media" hidden><b id="media-cifra"></b><span class="ver" id="media-estrellas"></span><span id="media-total"></span></p>
+      <ul class="resenas" id="resenas"><li class="vacio">No reviews have been published yet. Be the first to leave one!</li></ul>
+    </div>
+    <form class="formulario tarjeta" id="form-resena">
+      <h3>Leave a review</h3>
+      <fieldset class="calificar"><legend>Your rating</legend><div class="fila">
+        <input type="radio" name="estrellas" id="e1" value="1" required><label for="e1"><span aria-hidden="true">★</span><span class="vh">1 star</span></label>
+        <input type="radio" name="estrellas" id="e2" value="2" required><label for="e2"><span aria-hidden="true">★</span><span class="vh">2 stars</span></label>
+        <input type="radio" name="estrellas" id="e3" value="3" required><label for="e3"><span aria-hidden="true">★</span><span class="vh">3 stars</span></label>
+        <input type="radio" name="estrellas" id="e4" value="4" required><label for="e4"><span aria-hidden="true">★</span><span class="vh">4 stars</span></label>
+        <input type="radio" name="estrellas" id="e5" value="5" required><label for="e5"><span aria-hidden="true">★</span><span class="vh">5 stars</span></label>
+      </div></fieldset>
+      <label>Your name or channel<input name="nombre" required minlength="2" maxlength="40" autocomplete="nickname"></label>
+      <label>Your review<textarea name="comentario" required minlength="10" maxlength="600" rows="4"></textarea></label>
+      <div class="trampa" aria-hidden="true"><label>Leave this field empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn claro" type="submit">Send review</button>
+      <p class="aviso" role="status"></p>
+      <small>Once approved, your name, rating and comment are published. <a href="privacy.html#web">Privacy</a></small>
+    </form>
+  </div>
+</section>
+
 <section class="band apoyar" id="apoyar">
   <div>
     <h2>The app is free and complete. If it helps you, you can help it keep going</h2>
@@ -207,6 +235,22 @@
     <details><summary>Can a platform stop working?</summary><p>Yes, temporarily. The connection to TikTok and Kick doesn't use an official channel, so a change on their side may require a new version. The other platforms keep working in the meantime.</p></details>
     <details><summary>How do I report a bug or suggest an improvement?</summary><p>Say what happened, what you were doing and which version you use. <a data-enlace="contacto">Write to the developer</a></p></details>
   </div>
+</section>
+
+<section class="band tinte" id="contacto">
+  <h2>Questions, bugs or ideas? Write to me</h2>
+  <p class="lead">If it's a bug, say what happened, what you were doing and which version you use. I'll reply to your email.</p>
+  <form class="formulario" id="form-contacto">
+    <div class="dos">
+      <label>Name<input name="nombre" required maxlength="60" autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required maxlength="120" autocomplete="email"></label>
+    </div>
+    <label>Message<textarea name="mensaje" required minlength="10" maxlength="3000" rows="6"></textarea></label>
+    <input type="hidden" name="_subject" value="Message from the ReaderChatMultiStream website (EN)">
+    <div class="trampa" aria-hidden="true"><label>Leave this field empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn claro" type="submit">Send message</button>
+    <p class="aviso" role="status"></p>
+  </form>
 </section>
 </main>
 
