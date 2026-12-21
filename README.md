@@ -6,6 +6,6 @@ App gratuita para Windows y macOS que lee en voz alta el chat de tus directos de
 - **Última versión:** [Releases](https://github.com/helmut1996/ReaderChatMultiStream/releases/latest)
 - **Apoyar el proyecto:** https://ko-fi.com/helcode96
 
-Este repositorio contiene solo la web del proyecto y los instaladores. La app es gratuita pero no es de código abierto: consulta los [Términos de uso](https://readerchatmultistream.live/terminos.html) y las [Licencias de terceros](https://readerchatmultistream.live/licencias.html).
+Este repositorio contiene solo la web del proyecto y los instaladores. La app es gratuita pero no es de código abierto: consulta los [Términos de uso](https://readerchatmultistream.live/terminos) y las [Licencias de terceros](https://readerchatmultistream.live/licencias).
 
 © 2026 HelCode96. Todos los derechos reservados. ReaderChatMultiStream es un proyecto independiente, no afiliado a TikTok, Twitch, Kick ni OBS.

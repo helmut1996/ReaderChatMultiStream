@@ -1,3 +1,10 @@
+// Direcciones limpias: quien llega por un enlace antiguo (/privacidad.html, /index.html) ve en
+// la barra /privacidad o /, sin recargar. GitHub Pages sirve las dos formas.
+{
+  const limpia = location.pathname.replace(/(^|\/)index\.html$/, "$1").replace(/\.html$/, "");
+  if (limpia !== location.pathname) history.replaceState(null, "", limpia + location.search + location.hash);
+}
+
 // Textos que pone este archivo, según el idioma de la página (<html lang>). Los mensajes de la
 // demo están siempre en español: es el idioma en que habla la app si no se traduce.
 const TEXTOS = {
@@ -25,7 +32,7 @@ const $ = (id) => document.getElementById(id);
 for (const a of document.querySelectorAll("[data-enlace]")) {
   let url = CFG[a.dataset.enlace];
   // Con el formulario activo, "Contacto" lleva a él (en las páginas legales, al de la portada).
-  if (a.dataset.enlace === "contacto" && CFG.formspree) url = $("contacto") ? "#contacto" : "index.html#contacto";
+  if (a.dataset.enlace === "contacto" && CFG.formspree) url = $("contacto") ? "#contacto" : "./#contacto";
   if (url) {
     a.href = url;
     if (a.dataset.enlace === "donar") { a.target = "_blank"; a.rel = "noopener"; }
