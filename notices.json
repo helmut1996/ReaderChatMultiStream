@@ -1,5 +1,7 @@
 {
   "schema": 1,
   "notices": [],
-  "switches": []
+  "switches": [],
+  "latest_version": "1.0.1",
+  "download_link": "https://github.com/helmut1996/ReaderChatMultiStream/releases/tag/1.0.1"
 }
