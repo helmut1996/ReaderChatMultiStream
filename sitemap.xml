@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://readerchatmultistream.live/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://readerchatmultistream.live/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readerchatmultistream.live/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readerchatmultistream.live/"/>
+  </url>
+  <url>
+    <loc>https://readerchatmultistream.live/en/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://readerchatmultistream.live/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readerchatmultistream.live/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readerchatmultistream.live/"/>
+  </url>
+  <url>
+    <loc>https://readerchatmultistream.live/privacidad.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://readerchatmultistream.live/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readerchatmultistream.live/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readerchatmultistream.live/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://readerchatmultistream.live/en/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://readerchatmultistream.live/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readerchatmultistream.live/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readerchatmultistream.live/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://readerchatmultistream.live/terminos.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://readerchatmultistream.live/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readerchatmultistream.live/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readerchatmultistream.live/terminos.html"/>
+  </url>
+  <url>
+    <loc>https://readerchatmultistream.live/en/terms.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://readerchatmultistream.live/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readerchatmultistream.live/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readerchatmultistream.live/terminos.html"/>
+  </url>
+  <url>
+    <loc>https://readerchatmultistream.live/licencias.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://readerchatmultistream.live/licencias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readerchatmultistream.live/en/licenses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readerchatmultistream.live/licencias.html"/>
+  </url>
+  <url>
+    <loc>https://readerchatmultistream.live/en/licenses.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://readerchatmultistream.live/licencias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readerchatmultistream.live/en/licenses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readerchatmultistream.live/licencias.html"/>
+  </url>
+</urlset>
