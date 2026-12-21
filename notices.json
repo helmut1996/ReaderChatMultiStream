@@ -3,5 +3,14 @@
   "notices": [],
   "switches": [],
   "latest_version": "1.0.1",
-  "download_link": "https://github.com/helmut1996/ReaderChatMultiStream/releases/tag/1.0.1"
+  "download_link": "https://github.com/helmut1996/ReaderChatMultiStream/releases/tag/1.0.1",
+  "update": {
+    "version": "1.0.1",
+    "windows": {
+      "url": "https://github.com/helmut1996/ReaderChatMultiStream/releases/download/1.0.1/ReaderChatMultiStream.exe",
+      "size": 120760126,
+      "sha256": "bdd885fa6979981b3c59955ad827a279c3eb1da4ebffc3ddd27e9b17fbf91b6a"
+    },
+    "signature": "DpdNagg+Cf9FDnIky9tEpj1LgW4EKr2JPJ1jkvj6PCQkz+jN8xLMFtmnctsCPzlYrn4IYwMoQxWKA3fq5SeoDw=="
+  }
 }
