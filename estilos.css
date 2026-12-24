@@ -21,7 +21,7 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--noche)
 header a{color:#fff;text-decoration:none;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
 header a:not(.btn):hover{text-decoration:underline}
 header .btn.mini{min-height:40px;padding:6px 18px;font-size:15px}
-@media(max-width:560px){header .btn.mini{display:none}}
+@media(max-width:560px){header .btn.mini,header .ancho{display:none}}
 header .marca{font-weight:800;margin-right:auto}
 header .idioma{min-width:44px;justify-content:center;font-weight:700}
 @media(max-width:960px){header .sec{display:none}}
@@ -190,3 +190,24 @@ dialog::backdrop{background:#0b0b1acc}dialog h2{font-size:30px;margin-bottom:12p
 /* Entrada al hacer scroll (la activa web.js) */
 .revelar{opacity:0;transform:translateY(18px);transition:opacity .6s ease-out var(--retraso,0ms),transform .6s ease-out var(--retraso,0ms)}
 .revelar.visto{opacity:1;transform:none}
+/* Novedades de la 2.0 (novedades.html, en/whats-new.html y el avance de la portada) */
+.sello .hueco{background:none;color:var(--rosa)}
+.hero-imagen{display:block;width:100%;height:auto;border-radius:22px;box-shadow:14px 14px 0 var(--rojo)}
+.novedad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px clamp(28px,5vw,64px);align-items:center;margin-top:clamp(56px,8vw,104px);scroll-margin-top:90px}
+@media(min-width:901px){.novedad:nth-of-type(even){grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.novedad:nth-of-type(even)>.texto-novedad{order:2}}
+.novedad h3{font-size:clamp(25px,3vw,34px);line-height:1.12;font-weight:800;text-wrap:balance}
+.novedad p{color:var(--claro);margin-top:12px;font-size:18px}
+.novedad ul{padding-left:20px;margin-top:16px;display:grid;gap:8px}.novedad li::marker{color:var(--rosa)}
+.etiqueta{display:inline-block;font-size:14px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:16px;border:1px solid var(--rosa);color:var(--rosa)}
+.etiqueta.libre{border-color:#4ade80;color:#4ade80}
+.imagenes{display:grid;gap:16px}
+.imagenes img{display:block;width:100%;height:auto;border-radius:16px}
+.en-app{position:relative;display:block;border-radius:16px;border:1px solid #34345c;overflow:hidden}
+.en-app img{border-radius:0;transition:transform .3s ease-out}.en-app:hover img{transform:scale(1.02)}
+.en-app span{position:absolute;left:12px;bottom:12px;background:#0f0f23e6;color:#fff;font-size:14px;font-weight:700;padding:5px 12px;border-radius:999px}
+@media(max-width:900px){.novedad{grid-template-columns:minmax(0,1fr)}}
+.mosaico{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.mosaico a{color:#fff;text-decoration:none;display:grid;gap:10px}.mosaico a:hover b{text-decoration:underline}
+.mosaico img{display:block;width:100%;height:auto;border-radius:16px;transition:transform .2s ease-out}.mosaico a:hover img{transform:translateY(-4px)}
+@media(max-width:800px){.mosaico{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}}
+@media(prefers-reduced-motion:reduce){.en-app img,.mosaico img{transition:none}.en-app:hover img,.mosaico a:hover img{transform:none}}
