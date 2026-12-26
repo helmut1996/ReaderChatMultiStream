@@ -2,15 +2,59 @@
   "schema": 1,
   "notices": [],
   "switches": [],
-  "latest_version": "1.0.1",
-  "download_link": "https://github.com/helmut1996/ReaderChatMultiStream/releases/tag/1.0.1",
+  "latest_version": "2.0.0",
+  "download_link": "https://github.com/helmut1996/ReaderChatMultiStream/releases/tag/v2.0.0",
   "update": {
-    "version": "1.0.1",
+    "version": "2.0.0",
     "windows": {
-      "url": "https://github.com/helmut1996/ReaderChatMultiStream/releases/download/1.0.1/ReaderChatMultiStream.exe",
-      "size": 120760126,
-      "sha256": "bdd885fa6979981b3c59955ad827a279c3eb1da4ebffc3ddd27e9b17fbf91b6a"
+      "url": "https://github.com/helmut1996/ReaderChatMultiStream/releases/download/v2.0.0/ReaderChatMultiStream.exe",
+      "size": 82692096,
+      "sha256": "ab9ef83d8bbd9a205374a68d0264cdbf1e5ca3e87709953724c70438e7a523f9"
     },
-    "signature": "DpdNagg+Cf9FDnIky9tEpj1LgW4EKr2JPJ1jkvj6PCQkz+jN8xLMFtmnctsCPzlYrn4IYwMoQxWKA3fq5SeoDw=="
+    "signature": "CWQ0R6+YNjcbe3iMj/RkjRnV4YeR6nwZ2ky3d0b2XlhKrot67lzpKT4BHHcqDoBhbhtS20VvC2kNXFxEHnILCQ==",
+    "notes": {
+      "es": {
+        "features": [
+          "App rehecha por dentro: el archivo ocupa un tercio menos, tiene los colores de la web y una pantalla de carga nueva",
+          "Avatar que habla: Bubi mueve la boca con la voz y celebra donaciones, seguidores, suscripciones y raids. Guarda hasta 10 avatares con tus imágenes y cambia entre ellos",
+          "Saludo a los que entran: el avatar dice el nombre de quien llega a tu directo (en Twitch y Kick, con su primer mensaje). Se enciende en Overlays › Avatar",
+          "Pedidos de canciones de YouTube con !sr, con cola y overlay «Canciones»",
+          "Overlay «Alcancía»: un cerdito, un cofre o un tarro que se llena con las donaciones",
+          "Overlays «Redes sociales» (una tras otra), «Nieve y fiestas» (17 estilos y uno tuyo) y «Marco de cámara» (neón, chroma, pixel, anime y Navidad)",
+          "Overlay «Metas de cuenta regresiva»: cuánto falta de likes, compartidos, seguidores o espectadores, con tres estilos",
+          "Overlay «Bombas»: con cada donación estalla una y salen las fotos de quienes han donado",
+          "Gratis siempre: Top tap-tap y Top donadores con 3 a 20 puestos y cinco estilos, y la meta de seguidores con seis estilos",
+          "Vista previa de los overlays dentro de la app, sin que se vea en el directo, y pantalla de actualización con el progreso y las novedades de cada versión",
+          "Chat en vivo en el panel de OBS (silencia, oculta un mensaje o abre un perfil) y chat en pantalla con mensajes fijos si quieres",
+          "«Gratis por ahora»: Avatar, Alcancía, Redes sociales, Nieve y fiestas, Marco de cámara, Metas de cuenta regresiva y Bombas serán de pago más adelante. Canciones y los demás overlays seguirán gratis"
+        ],
+        "fixes": [
+          "Kick vuelve a conectar",
+          "Más seguridad: la herramienta del enlace público se comprueba antes de usarla y la ventana solo carga su propio contenido",
+          "Se quitaron las voces de personaje «estilo Miku» y «estilo Vegeta»; si usabas una, elige otra en Ajustes › Voz"
+        ]
+      },
+      "en": {
+        "features": [
+          "Rebuilt from the inside: the file is a third smaller, it matches the colors of the website and it has a new loading screen",
+          "Talking avatar: Bubi moves its mouth with the voice and celebrates donations, followers, subs and raids. Save up to 10 avatars with your own images and switch between them",
+          "Greet people who join: the avatar says the name of whoever arrives (on Twitch and Kick, on their first message). Turn it on in Overlays › Avatar",
+          "YouTube song requests with !sr, with a queue and a “Songs” overlay",
+          "“Donation jar” overlay: a piggy bank, a chest or a jar that fills up with donations",
+          "“Social media” (one after another), “Snow & holidays” (17 styles plus your own) and “Webcam frame” (neon, chroma, pixel, anime and Christmas) overlays",
+          "“Countdown goals” overlay: how many likes, shares, followers or viewers are left, in three styles",
+          "“Bombs” overlay: every donation sets one off and the photos of your donors come flying out",
+          "Always free: Top likes and Top donors with 3 to 20 places and five styles, and the follower goal with six styles",
+          "Preview the overlays inside the app without showing them on stream, and an update screen with the progress and what's new in each version",
+          "Live chat in the OBS panel (mute, hide a message or open a profile), and an on-screen chat that can keep messages fixed",
+          "“Free for now”: Avatar, Donation jar, Social media, Snow & holidays, Webcam frame, Countdown goals and Bombs will be paid later on. Songs and the other overlays stay free"
+        ],
+        "fixes": [
+          "Kick connects again",
+          "Safer: the public link tool is verified before it runs, and the window only loads its own content",
+          "The “Miku style” and “Vegeta style” character voices were removed; if you used one, pick another in Settings › Voice"
+        ]
+      }
+    }
   }
 }
