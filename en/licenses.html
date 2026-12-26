@@ -25,9 +25,349 @@
     <li><strong>edge-tts</strong> (LGPL-3.0) and <strong>pyttsx3</strong> (MPL-2.0) are included unmodified. Their source code is available on their pages, and you may replace them with another version in your installation.</li>
     <li><strong>TikTokLive</strong> and <strong>TikTokLiveProto</strong> use the AGPL-3.0 with an additional permission (section 18) that allows integrating them into tools like this one without changing their license.</li>
     <li><strong>PyInstaller</strong> only provides the program launcher, under its license exception, which allows distributing packaged programs under any license.</li>
+    <li>The Rust components under the <strong>MPL-2.0</strong> are included unmodified, and their source code is available on their pages.</li>
     <li><strong>Argos Translate models</strong> are not shipped with the app: they are downloaded from argos-net.com if you turn on translation, under their own license.</li>
   </ul>
-  <h2>Included components</h2>
+  <h2>Components of version 2.0 (Rust)</h2>
+  <table>
+    <thead><tr><th scope="col">Component</th><th scope="col">Version</th><th scope="col">License</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="https://github.com/oyvindln/adler2">adler2</a></th><td>2.0.1</td><td>0BSD OR MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/BurntSushi/aho-corasick">aho-corasick</a></th><td>1.1.5</td><td>Unlicense OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dropbox/rust-alloc-no-stdlib">alloc-no-stdlib</a></th><td>3.0.0</td><td>BSD-3-Clause</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dropbox/rust-alloc-no-stdlib">alloc-stdlib</a></th><td>0.3.0</td><td>BSD-3-Clause</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/anyhow">anyhow</a></th><td>1.0.105</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/bluss/arrayvec">arrayvec</a></th><td>0.7.9</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/aws/aws-lc-rs">aws-lc-rs</a></th><td>1.20.0</td><td>ISC AND (Apache-2.0 OR ISC)</td></tr>
+      <tr><th scope="row"><a href="https://github.com/aws/aws-lc-rs">aws-lc-sys</a></th><td>0.48.0</td><td>ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)</td></tr>
+      <tr><th scope="row"><a href="https://github.com/marshallpierce/rust-base64">base64</a></th><td>0.23.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/contain-rs/bit-vec">bit-set</a></th><td>0.11.1</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/contain-rs/bit-vec">bit-vec</a></th><td>0.10.2</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/bitflags/bitflags">bitflags</a></th><td>1.3.2</td><td>MIT/Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/bitflags/bitflags">bitflags</a></th><td>2.13.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/utils">block-buffer</a></th><td>0.10.4</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/utils">block-buffer</a></th><td>0.12.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dropbox/rust-brotli">brotli</a></th><td>9.1.6</td><td>BSD-3-Clause AND MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dropbox/rust-brotli-decompressor">brotli-decompressor</a></th><td>6.4.2</td><td>BSD-3-Clause/MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/fitzgen/bumpalo">bumpalo</a></th><td>3.20.4</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Lokathor/bytemuck">bytemuck</a></th><td>1.25.2</td><td>Zlib OR Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/BurntSushi/byteorder">byteorder</a></th><td>1.5.1</td><td>Unlicense OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/image-rs/byteorder-lite">byteorder-lite</a></th><td>0.1.0</td><td>Unlicense OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tokio-rs/bytes">bytes</a></th><td>1.12.2</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/camino-rs/camino">camino</a></th><td>1.2.6</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/cargo">cargo-platform</a></th><td>0.3.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/oli-obk/cargo_metadata">cargo_metadata</a></th><td>0.23.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/mdsteele/rust-cfb">cfb</a></th><td>0.14.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/cfg-if">cfg-if</a></th><td>1.0.5</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/stream-ciphers">chacha20</a></th><td>0.10.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/chronotope/chrono">chrono</a></th><td>0.4.46</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/image-rs/color_quant.git">color_quant</a></th><td>1.1.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/formats">const-oid</a></th><td>0.10.3</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://codeberg.org/cesarb/constant_time_eq">constant_time_eq</a></th><td>0.6.2</td><td>CC0-1.0 OR MIT-0 OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/SergioBenitez/cookie-rs">cookie</a></th><td>0.18.4</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/thomcc/core_detect">core_detect</a></th><td>1.0.0</td><td>MIT/Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rustaudio/cpal">cpal</a></th><td>0.16.0</td><td>Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/utils">cpufeatures</a></th><td>0.2.17</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/utils">cpufeatures</a></th><td>0.3.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/srijs/rust-crc32fast">crc32fast</a></th><td>1.5.6</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/crossbeam-rs/crossbeam">crossbeam-channel</a></th><td>0.5.17</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/crossbeam-rs/crossbeam">crossbeam-utils</a></th><td>0.8.23</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/traits">crypto-common</a></th><td>0.1.7</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/traits">crypto-common</a></th><td>0.2.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/rust-cssparser">cssparser</a></th><td>0.38.0</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/rust-cssparser">cssparser-macros</a></th><td>0.7.1</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jkawamoto/ctranslate2-rs">ct2rs</a></th><td>0.12.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jkawamoto/ctranslate2-rs">ct2rs-sys</a></th><td>0.12.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/mmastrac/linktime">ctor</a></th><td>1.0.15</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/OpenNMT/CTranslate2">CTranslate2</a></th><td>4.9.2</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek">curve25519-dalek</a></th><td>5.1.0</td><td>BSD-3-Clause</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dalek-cryptography/curve25519-dalek">curve25519-dalek-derive</a></th><td>0.1.1</td><td>MIT/Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/cxx">cxx</a></th><td>1.0.206</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/cxx">cxxbridge-macro</a></th><td>1.0.206</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/TedDriggs/darling">darling</a></th><td>0.24.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/TedDriggs/darling">darling_core</a></th><td>0.24.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/TedDriggs/darling">darling_macro</a></th><td>0.24.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rustaudio/sample.git">dasp_sample</a></th><td>0.11.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/ia0/data-encoding">data-encoding</a></th><td>2.11.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jhpratt/deranged">deranged</a></th><td>0.5.9</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/JelteF/derive_more">derive_more</a></th><td>2.1.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/JelteF/derive_more">derive_more-impl</a></th><td>2.1.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/traits">digest</a></th><td>0.10.7</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/traits">digest</a></th><td>0.11.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/soc/dirs-rs">dirs</a></th><td>6.0.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://codeberg.org/dirs/dirs-rs">dirs</a></th><td>7.0.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dirs-dev/dirs-sys-rs">dirs-sys</a></th><td>0.5.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/yaahc/displaydoc">displaydoc</a></th><td>0.2.7</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/niklak/dom_query">dom_query</a></th><td>0.30.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-windowing/winit">dpi</a></th><td>0.1.2</td><td>Apache-2.0 AND MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/dtoa">dtoa</a></th><td>1.0.11</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/upsuper/dtoa-short">dtoa-short</a></th><td>0.3.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://gitlab.com/kornelski/dunce">dunce</a></th><td>1.0.5</td><td>CC0-1.0 OR MIT-0 OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/dyn-clone">dyn-clone</a></th><td>1.0.20</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/signatures">ed25519</a></th><td>3.0.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek">ed25519-dalek</a></th><td>3.0.0</td><td>BSD-3-Clause</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rayon-rs/either">either</a></th><td>1.19.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/hsivonen/encoding_rs">encoding_rs</a></th><td>0.8.44</td><td>(Apache-2.0 OR MIT) AND BSD-3-Clause</td></tr>
+      <tr><th scope="row"><a href="https://github.com/indexmap-rs/equivalent">equivalent</a></th><td>1.0.3</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/erased-serde">erased-serde</a></th><td>0.4.12</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/depp/extended-rs">extended</a></th><td>0.1.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/smol-rs/fastrand">fastrand</a></th><td>2.5.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/image-rs/fdeflate">fdeflate</a></th><td>0.3.7</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/alexcrichton/filetime">filetime</a></th><td>0.2.30</td><td>MIT/Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/flate2-rs">flate2</a></th><td>1.1.11</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/rust-fnv">fnv</a></th><td>1.0.7</td><td>Apache-2.0 / MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/orlp/foldhash">foldhash</a></th><td>0.2.0</td><td>Zlib</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/rust-url">form_urlencoded</a></th><td>1.2.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/futures-rs">futures-core</a></th><td>0.3.34</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/futures-rs">futures-macro</a></th><td>0.3.34</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/futures-rs">futures-sink</a></th><td>0.3.34</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/futures-rs">futures-task</a></th><td>0.3.34</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/futures-rs">futures-util</a></th><td>0.3.34</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/fizyk20/generic-array.git">generic-array</a></th><td>0.14.7</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-random/getrandom">getrandom</a></th><td>0.3.4</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-random/getrandom">getrandom</a></th><td>0.4.4</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/image-rs/image-gif">gif</a></th><td>0.14.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/glob">glob</a></th><td>0.3.4</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/global-hotkey">global-hotkey</a></th><td>0.8.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/hashbrown">hashbrown</a></th><td>0.12.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/hashbrown">hashbrown</a></th><td>0.17.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/withoutboats/heck">heck</a></th><td>0.5.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/html5ever">html5ever</a></th><td>0.40.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/hyperium/http">http</a></th><td>1.6.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/seanmonstar/httparse">httparse</a></th><td>1.10.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/hybrid-array">hybrid-array</a></th><td>0.4.16</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/mdsteele/rust-ico">ico</a></th><td>0.6.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">icu_collections</a></th><td>2.4.0</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">icu_locale_core</a></th><td>2.4.0</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">icu_normalizer</a></th><td>2.4.0</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">icu_normalizer_data</a></th><td>2.4.0</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">icu_properties</a></th><td>2.4.0</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">icu_properties_data</a></th><td>2.4.0</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">icu_provider</a></th><td>2.4.0</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/TedDriggs/ident_case">ident_case</a></th><td>1.0.1</td><td>MIT/Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/rust-url/">idna</a></th><td>1.1.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/hsivonen/idna_adapter">idna_adapter</a></th><td>1.2.2</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/image-rs/image">image</a></th><td>0.25.10</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/image-rs/image-webp">image-webp</a></th><td>0.2.5</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/bluss/indexmap">indexmap</a></th><td>1.9.3</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/indexmap-rs/indexmap">indexmap</a></th><td>2.15.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/bojand/infer">infer</a></th><td>0.22.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-itertools/itertools">itertools</a></th><td>0.15.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/itoa">itoa</a></th><td>1.0.19</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/idubrov/json-patch">json-patch</a></th><td>5.0.0</td><td>MIT/Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/chanced/jsonptr">jsonptr</a></th><td>0.8.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pyfisch/keyboard-types">keyboard-types</a></th><td>0.7.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-windowing/keyboard-types">keyboard-types</a></th><td>0.8.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang-nursery/lazy-static.rs">lazy_static</a></th><td>1.5.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/libc">libc</a></th><td>0.2.192</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/link-cplusplus">link-cplusplus</a></th><td>1.0.12</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">litemap</a></th><td>0.8.3</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Amanieu/parking_lot">lock_api</a></th><td>0.4.14</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/log">log</a></th><td>0.4.35</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/html5ever">markup5ever</a></th><td>0.40.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/BurntSushi/memchr">memchr</a></th><td>2.8.4</td><td>Unlicense OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/hyperium/mime">mime</a></th><td>0.3.18</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide">miniz_oxide</a></th><td>0.8.9</td><td>MIT OR Zlib OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide">miniz_oxide</a></th><td>0.9.1</td><td>MIT OR Zlib OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tokio-rs/mio">mio</a></th><td>1.2.6</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/awxkee/moxcms.git">moxcms</a></th><td>0.8.2</td><td>BSD-3-Clause OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/muda">muda</a></th><td>0.22.3</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/hsivonen/multiversion_no_op">multiversion_no_op</a></th><td>1.0.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/mbrubeck/rust-debug-unreachable">new_debug_unreachable</a></th><td>1.0.6</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/MSxDOS/ntapi">ntapi</a></th><td>0.4.3</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jhpratt/num-conv">num-conv</a></th><td>0.2.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-num/num-derive">num-derive</a></th><td>0.4.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-num/num-traits">num-traits</a></th><td>0.2.19</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/matklad/once_cell">once_cell</a></th><td>1.21.4</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/uxlfoundation/oneDNN">oneDNN</a></th><td>3.14.1</td><td>Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jkawamoto/onednn-src">onednn-src</a></th><td>0.1.25</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Byron/open-rs">open</a></th><td>5.4.5</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/soc/option-ext.git">option-ext</a></th><td>0.2.0</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Amanieu/parking_lot">parking_lot</a></th><td>0.12.5</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Amanieu/parking_lot">parking_lot_core</a></th><td>0.9.12</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/rust-url/">percent-encoding</a></th><td>2.3.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-phf/rust-phf">phf</a></th><td>0.14.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-phf/rust-phf">phf_generator</a></th><td>0.14.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-phf/rust-phf">phf_macros</a></th><td>0.14.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-phf/rust-phf">phf_shared</a></th><td>0.14.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/taiki-e/pin-project-lite">pin-project-lite</a></th><td>0.2.19</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/ebarnard/rust-plist/">plist</a></th><td>1.11.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/image-rs/image-png">png</a></th><td>0.18.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">potential_utf</a></th><td>0.1.6</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jhpratt/powerfmt">powerfmt</a></th><td>0.2.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/emilio/precomputed-hash">precomputed-hash</a></th><td>0.1.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/proc-macro2">proc-macro2</a></th><td>1.0.107</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tokio-rs/prost">prost</a></th><td>0.14.6</td><td>Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tokio-rs/prost">prost-derive</a></th><td>0.14.6</td><td>Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/awxkee/pxfm">pxfm</a></th><td>0.2.2</td><td>BSD-3-Clause OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://crates.io/crates/quick-error">quick-error</a></th><td>2.0.1</td><td>MIT/Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tafia/quick-xml">quick-xml</a></th><td>0.42.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/quote">quote</a></th><td>1.0.47</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-random/rand">rand</a></th><td>0.10.5</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-random/rand_core">rand_core</a></th><td>0.10.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-windowing/raw-window-handle">raw-window-handle</a></th><td>0.6.2</td><td>MIT OR Apache-2.0 OR Zlib</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/regex">regex</a></th><td>1.13.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/regex">regex-automata</a></th><td>0.4.19</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/regex">regex-syntax</a></th><td>0.8.12</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/PolyMeilex/rfd">rfd</a></th><td>0.15.4</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/rustc-hash">rustc-hash</a></th><td>2.1.5</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rustls/rustls">rustls</a></th><td>0.23.49</td><td>Apache-2.0 OR ISC OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rustls/pki-types">rustls-pki-types</a></th><td>1.16.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rustls/webpki">rustls-webpki</a></th><td>0.103.17</td><td>ISC</td></tr>
+      <tr><th scope="row"><a href="https://github.com/BurntSushi/same-file">same-file</a></th><td>1.0.6</td><td>Unlicense/MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/GREsau/schemars">schemars</a></th><td>0.8.22</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/GREsau/schemars">schemars_derive</a></th><td>0.8.22</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/bluss/scopeguard">scopeguard</a></th><td>1.2.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/stylo">selectors</a></th><td>0.41.0</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/semver">semver</a></th><td>1.0.28</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/danieldk/sentencepiece.git">sentencepiece</a></th><td>0.14.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/danieldk/sentencepiece.git">sentencepiece-sys</a></th><td>0.14.0</td><td>Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/serde-rs/serde">serde</a></th><td>1.0.230</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/serde-untagged">serde-untagged</a></th><td>0.1.9</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/serde-rs/serde">serde_core</a></th><td>1.0.230</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/serde-rs/serde">serde_derive</a></th><td>1.0.230</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/serde-rs/serde">serde_derive_internals</a></th><td>0.29.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/serde-rs/json">serde_json</a></th><td>1.0.157</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/serde-repr">serde_repr</a></th><td>0.1.21</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/toml-rs/toml">serde_spanned</a></th><td>1.1.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jonasbb/serde_with/">serde_with</a></th><td>3.25.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jonasbb/serde_with/">serde_with_macros</a></th><td>3.25.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/chippers/serialize-to-javascript">serialize-to-javascript</a></th><td>0.1.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/chippers/serialize-to-javascript">serialize-to-javascript-impl</a></th><td>0.1.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/stylo">servo_arc</a></th><td>0.5.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/hashes">sha1</a></th><td>0.11.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/hashes">sha2</a></th><td>0.10.9</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/hashes">sha2</a></th><td>0.11.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/traits">signature</a></th><td>3.0.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/mcountryman/simd-adler32">simd-adler32</a></th><td>0.3.10</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rusticstuff/simdutf8">simdutf8</a></th><td>0.1.5</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/jedisct1/rust-siphash">siphasher</a></th><td>1.0.5</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tokio-rs/slab">slab</a></th><td>0.4.12</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/smallvec/smallvec">smallvec</a></th><td>1.16.7</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rust-lang/socket2">socket2</a></th><td>0.6.7</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/storyyeller/stable_deref_trait">stable_deref_trait</a></th><td>1.2.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/string-cache">string_cache</a></th><td>0.11.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rapidfuzz/strsim-rs">strsim</a></th><td>0.11.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dalek-cryptography/subtle">subtle</a></th><td>2.6.1</td><td>BSD-3-Clause</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia-bundle-mp3</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia-codec-pcm</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia-codec-vorbis</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia-core</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia-format-ogg</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia-format-riff</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia-metadata</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/pdeljanov/Symphonia">symphonia-utils-xiph</a></th><td>0.5.5</td><td>MPL-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/syn">syn</a></th><td>2.0.119</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/syn">syn</a></th><td>3.0.10</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/mystor/synstructure">synstructure</a></th><td>0.14.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/GuillaumeGomez/sysinfo">sysinfo</a></th><td>0.37.2</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/tao">tao</a></th><td>0.38.0</td><td>Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/composefs/tar-rs">tar</a></th><td>0.4.47</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/tauri">tauri</a></th><td>2.13.1</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/tauri">tauri-codegen</a></th><td>2.8.1</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/tauri">tauri-macros</a></th><td>2.8.1</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/plugins-workspace">tauri-plugin-global-shortcut</a></th><td>2.4.1</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/tauri">tauri-runtime</a></th><td>2.13.1</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/tauri">tauri-runtime-wry</a></th><td>2.14.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/tauri">tauri-utils</a></th><td>2.11.1</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/html5ever">tendril</a></th><td>0.5.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/thiserror">thiserror</a></th><td>2.0.21</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/thiserror">thiserror-impl</a></th><td>2.0.21</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/time-rs/time">time</a></th><td>0.3.55</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/time-rs/time">time-core</a></th><td>0.1.9</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/time-rs/time">time-macros</a></th><td>0.2.32</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">tinystr</a></th><td>0.8.5</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Lokathor/tinyvec">tinyvec</a></th><td>1.13.3</td><td>Zlib OR Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tokio-rs/tokio">tokio</a></th><td>1.55.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tokio-rs/tokio">tokio-macros</a></th><td>2.7.2</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rustls/tokio-rustls">tokio-rustls</a></th><td>0.26.6</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/snapview/tokio-tungstenite">tokio-tungstenite</a></th><td>0.30.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/toml-rs/toml">toml</a></th><td>1.2.3+spec-1.1.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/toml-rs/toml">toml_datetime</a></th><td>1.1.3+spec-1.1.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/toml-rs/toml">toml_parser</a></th><td>1.1.7+spec-1.1.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/toml-rs/toml">toml_writer</a></th><td>1.2.0+spec-1.1.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/snapview/tungstenite-rs">tungstenite</a></th><td>0.30.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/chipsenkbeil/typed-path">typed-path</a></th><td>0.13.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/typeid">typeid</a></th><td>1.0.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/paholg/typenum">typenum</a></th><td>1.20.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/unicode-ident">unicode-ident</a></th><td>1.0.27</td><td>(MIT OR Apache-2.0) AND Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-rs/unicode-normalization">unicode-normalization</a></th><td>0.1.26</td><td>(MIT OR Apache-2.0) AND Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-rs/unicode-properties">unicode-properties</a></th><td>0.1.5</td><td>(MIT OR Apache-2.0) AND Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-rs/unicode-script">unicode-script</a></th><td>0.5.9</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-rs/unicode-segmentation">unicode-segmentation</a></th><td>1.14.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/briansmith/untrusted">untrusted</a></th><td>0.9.0</td><td>ISC</td></tr>
+      <tr><th scope="row"><a href="https://github.com/algesten/ureq">ureq</a></th><td>3.6.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/algesten/ureq-proto">ureq-proto</a></th><td>0.7.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/rust-url">url</a></th><td>2.5.9</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/denoland/rust-urlpattern">urlpattern</a></th><td>0.6.0</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/algesten/utf8-zero">utf8-zero</a></th><td>0.8.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/hsivonen/utf8_iter">utf8_iter</a></th><td>1.1.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/hsivonen/utf_types">utf_types</a></th><td>1.0.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/uuid-rs/uuid">uuid</a></th><td>1.29.3</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/BurntSushi/walkdir">walkdir</a></th><td>2.5.1</td><td>Unlicense/MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/daxpedda/web-time">web-time</a></th><td>1.1.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/servo/html5ever">web_atoms</a></th><td>0.3.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rustls/webpki-roots">webpki-roots</a></th><td>0.26.11</td><td>CDLA-Permissive-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/rustls/webpki-roots">webpki-roots</a></th><td>1.0.12</td><td>CDLA-Permissive-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/wravery/webview2-rs">webview2-com</a></th><td>0.39.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/wravery/webview2-rs">webview2-com-macros</a></th><td>0.8.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/wravery/webview2-rs">webview2-com-sys</a></th><td>0.39.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/image-rs/weezl">weezl</a></th><td>0.1.12</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/retep998/winapi-rs">winapi</a></th><td>0.3.9</td><td>MIT/Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/BurntSushi/winapi-util">winapi-util</a></th><td>0.1.11</td><td>Unlicense OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/tauri-plugin-vibrancy">window-vibrancy</a></th><td>0.8.1</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows</a></th><td>0.54.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows</a></th><td>0.61.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows</a></th><td>0.62.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-collections</a></th><td>0.2.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-collections</a></th><td>0.3.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-core</a></th><td>0.54.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-core</a></th><td>0.61.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-core</a></th><td>0.62.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-future</a></th><td>0.2.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-future</a></th><td>0.3.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-implement</a></th><td>0.60.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-interface</a></th><td>0.59.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-link</a></th><td>0.1.3</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-link</a></th><td>0.101.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-link</a></th><td>0.2.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-numerics</a></th><td>0.2.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-numerics</a></th><td>0.3.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-result</a></th><td>0.1.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-result</a></th><td>0.3.4</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-result</a></th><td>0.4.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-strings</a></th><td>0.4.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-strings</a></th><td>0.5.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-sys</a></th><td>0.101.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-sys</a></th><td>0.59.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-sys</a></th><td>0.61.2</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-targets</a></th><td>0.52.6</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-threading</a></th><td>0.1.0</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-threading</a></th><td>0.2.1</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows-version</a></th><td>0.1.7</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/microsoft/windows-rs">windows_x86_64_msvc</a></th><td>0.52.6</td><td>MIT OR Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/winnow-rs/winnow">winnow</a></th><td>1.0.5</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">writeable</a></th><td>0.6.4</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/tauri-apps/wry">wry</a></th><td>0.58.2</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">yoke</a></th><td>0.8.4</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">yoke-derive</a></th><td>0.8.4</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">zerofrom</a></th><td>0.1.8</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">zerofrom-derive</a></th><td>0.1.8</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/utils">zeroize</a></th><td>1.9.2</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/RustCrypto/utils">zeroize_derive</a></th><td>1.5.0</td><td>Apache-2.0 OR MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">zerotrie</a></th><td>0.2.5</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">zerovec</a></th><td>0.11.9</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/unicode-org/icu4x">zerovec-derive</a></th><td>0.11.7</td><td>Unicode-3.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/zip-rs/zip2">zip</a></th><td>9.10.1</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/trifectatechfoundation/zlib-rs">zlib-rs</a></th><td>0.6.10</td><td>Zlib</td></tr>
+      <tr><th scope="row"><a href="https://github.com/dtolnay/zmij">zmij</a></th><td>1.0.23</td><td>MIT</td></tr>
+      <tr><th scope="row"><a href="https://github.com/zopfli-rs/zopfli">zopfli</a></th><td>0.8.4</td><td>Apache-2.0</td></tr>
+      <tr><th scope="row"><a href="https://github.com/etemesi254/zune-image">zune-core</a></th><td>0.5.5</td><td>MIT OR Apache-2.0 OR Zlib</td></tr>
+      <tr><th scope="row"><a href="https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg">zune-jpeg</a></th><td>0.5.17</td><td>MIT OR Apache-2.0 OR Zlib</td></tr>
+    </tbody>
+  </table>
+  <h2>Components of the TikTok reader and of versions 1.0.x (Python)</h2>
   <table>
     <thead><tr><th scope="col">Component</th><th scope="col">Version</th><th scope="col">License</th></tr></thead>
     <tbody>
