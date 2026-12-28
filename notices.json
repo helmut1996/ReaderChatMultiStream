@@ -2,35 +2,33 @@
   "schema": 1,
   "notices": [],
   "switches": [],
-  "latest_version": "2.1.0",
-  "download_link": "https://github.com/helmut1996/ReaderChatMultiStream/releases/tag/v2.1.0",
+  "latest_version": "2.2.0",
+  "download_link": "https://github.com/helmut1996/ReaderChatMultiStream/releases/tag/v2.2.0",
   "update": {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "windows": {
-      "url": "https://github.com/helmut1996/ReaderChatMultiStream/releases/download/v2.1.0/ReaderChatMultiStream.exe",
-      "size": 82736128,
-      "sha256": "53ff23a8c365c9343da71b1fb700abfcecda3a6984b4c2499f24c0eba8da3a70"
+      "url": "https://github.com/helmut1996/ReaderChatMultiStream/releases/download/v2.2.0/ReaderChatMultiStream.exe",
+      "size": 82315264,
+      "sha256": "519fc454e79c51df51fefdb3af0d6893ffd2e1b6cc855bd02580a6527040b3b1"
     },
-    "signature": "SnnqB4rhDVYTyNZCVzBoQLubnRkAa9wfrzP73fZt4yCYvOhgOxdWKE6vx5hlDKddrNM10pdg8E7BOPNPm+kCDA==",
+    "signature": "quOSBGTxI4s2hEbEn6dM5rytKkk6o7o8oONnn2LfMY1KH7j2uvEcZN5gxAAHbHvDLCB3fqUIKBLUA4/wLTypAQ==",
     "notes": {
       "es": {
         "features": [
-          "Saludos personalizados: agrega el usuario de una persona y escribe su propio saludo para cuando entre a tu directo. También puedes saludar solo a los de tu lista. Está en Overlays › Avatar",
-          "Mensajes filtrados: pulsa «Ver mensaje completo» en la lista En vivo para leer la oración original, qué palabra se filtró y por qué. Solo lo ves tú",
-          "El tiempo extensible se para al terminar el directo y sigue donde se quedó en el próximo. Puedes desactivarlo en Overlays › Temporizador"
-        ],
-        "fixes": [
-          "La memoria que muestra la app coincide con la del Administrador de tareas: antes contaba varias veces la que comparten sus procesos"
+          "TikTok LIVE Studio: copia el enlace de cada overlay una sola vez. La dirección ya no cambia al volver a abrir la app. Usa «Copiar para LIVE Studio» y abre la app antes que LIVE Studio",
+          "Nuevo overlay, Amigos de la Transmisión: quienes más donan corren por la pantalla como personajes dibujados. El que más da es el más grande y lleva corona",
+          "Lo que esos amigos escriben en el chat sale en una burbuja. Hay un enlace con todas las plataformas y otro para TikTok, Twitch y Kick, sin mezclar las donaciones",
+          "Saludo a los que entran: elige a quién saludar en cada plataforma. Por ejemplo, solo a tus seguidores en TikTok y a todos en Twitch. Está en Overlays › Avatar",
+          "El overlay Canciones y los pedidos con !sr ya no forman parte de la app. Tu cola guardada no se borra"
         ]
       },
       "en": {
         "features": [
-          "Personal greetings: add someone's username and write their own greeting for when they join your stream. You can also greet only the people on your list. Find it in Overlays › Avatar",
-          "Filtered messages: press “Show full message” in the live list to read the original sentence, which word was filtered and why. Only you can see it",
-          "Extensible time stops when the stream ends and continues where it left off on the next one. You can turn this off in Overlays › Timer"
-        ],
-        "fixes": [
-          "The memory shown in the app matches Task Manager: it used to count the memory shared by its processes several times"
+          "TikTok LIVE Studio: copy each overlay link just once. The address no longer changes when you reopen the app. Use “Copy for LIVE Studio” and open the app before LIVE Studio",
+          "New overlay, Stream Friends: your top donors run across the screen as drawn characters. Whoever gives the most is the biggest and wears a crown",
+          "What those friends type in chat shows up in a bubble. There is one link for every platform together and one each for TikTok, Twitch and Kick, so donations don't mix",
+          "Greeting people who join: choose who to greet on each platform. For example, only your followers on TikTok and everyone on Twitch. Find it in Overlays › Avatar",
+          "The Songs overlay and !sr requests are no longer part of the app. Your saved queue is not deleted"
         ]
       }
     }
