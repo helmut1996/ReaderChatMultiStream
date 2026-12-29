@@ -203,8 +203,9 @@ dialog::backdrop{background:#0b0b1acc}dialog h2{font-size:30px;margin-bottom:12p
 .imagenes{display:grid;gap:16px}
 .imagenes img{display:block;width:100%;height:auto;border-radius:16px}
 .en-app{position:relative;display:block;border-radius:16px;border:1px solid #34345c;overflow:hidden}
+.en-app picture,.galeria picture{display:block}
 .en-app img{border-radius:0;transition:transform .3s ease-out}.en-app:hover img{transform:scale(1.02)}
-.en-app span{position:absolute;left:12px;bottom:12px;background:#0f0f23e6;color:#fff;font-size:14px;font-weight:700;padding:5px 12px;border-radius:999px}
+.en-app span{position:absolute;right:12px;bottom:12px;background:#0f0f23e6;color:#fff;font-size:14px;font-weight:700;padding:5px 12px;border-radius:999px}
 @media(max-width:900px){.novedad{grid-template-columns:minmax(0,1fr)}}
 .mosaico{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
 .mosaico a{color:#fff;text-decoration:none;display:grid;gap:10px}.mosaico a:hover b{text-decoration:underline}
