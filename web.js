@@ -35,11 +35,25 @@ for (const a of document.querySelectorAll("[data-enlace]")) {
   if (a.dataset.enlace === "contacto" && CFG.formspree) url = $("contacto") ? "#contacto" : "./#contacto";
   if (url) {
     a.href = url;
+    if (a.dataset.enlace === "descarga") {
+      a.dataset.goatcounterClick = "descarga";
+      a.dataset.goatcounterTitle = "Clic en Descargar";
+    }
     if (a.dataset.enlace === "donar") { a.target = "_blank"; a.rel = "noopener"; }
   } else {
     a.setAttribute("aria-disabled", "true");
     a.textContent += T.pronto;
   }
+}
+
+// --- Contador de visitas (GoatCounter) ---
+// contador.js es una copia de https://gc.zgo.at/count.js: así la web no ejecuta scripts de otros sitios.
+// Cuenta la página y los clics en los botones de descarga; en localhost no cuenta nada.
+if (CFG.goatcounter) {
+  const s = document.createElement("script");
+  s.dataset.goatcounter = `https://${CFG.goatcounter}.goatcounter.com/count`;
+  s.src = new URL("contador.js", document.querySelector('script[src$="web.js"]').src).href;
+  document.body.append(s);
 }
 
 if ($("demo")) {

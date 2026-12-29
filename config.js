@@ -19,6 +19,10 @@ window.CONFIG = {
   // y tu correo deja de aparecer en la web (el mailto de arriba queda solo como reserva).
   formspree: "https://formspree.io/f/mnpvgaqe",
 
+  // Contador de visitas (goatcounter.com, sin cookies). Solo el código: para https://xxx.goatcounter.com, "xxx".
+  // Vacío, no se cuenta nada. Para no contar tus propias visitas, abre una vez la web con #toggle-goatcounter.
+  goatcounter: "helcode96",
+
   // Reseñas. En Supabase › Project Settings › API: la "Project URL" y la clave pública
   // ("anon" o "publishable"). Nunca pongas aquí la "service_role" ni la "secret".
   // Antes, ejecuta una vez supabase/resenas.sql en el SQL Editor.
